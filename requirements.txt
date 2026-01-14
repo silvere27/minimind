@@ -28,3 +28,5 @@ wandb==0.18.3
 streamlit==1.30.0
 torch==2.2.2
 torchvision==0.17.2
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
+werkzeug>=3.1.5 # not directly required, pinned by Snyk to avoid a vulnerability
